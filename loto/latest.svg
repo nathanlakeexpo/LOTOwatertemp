@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
 <title id="title">Lake of the Ozarks conditions</title>
-<desc id="desc">A current water temperature is unavailable. Ameren's last located surface water temperature report was 61 degrees Fahrenheit on December 4, 2026 at 8:31 AM Central Standard Time. Lake Ozarks Dock and Lift reports an Ameren Bagnell Dam headwater level of 657.43 feet Union Electric datum at 5:00 AM on December 6, 2026. Updated December 7 at 8:09 AM Central Standard Time.</desc>
+<desc id="desc">A current water temperature is unavailable. Ameren's last located surface water temperature report was 61 degrees Fahrenheit on December 4, 2026 at 8:31 AM Central Standard Time. Lake Ozarks Dock and Lift reports an Ameren Bagnell Dam headwater level of 657.43 feet Union Electric datum at 5:00 AM on December 7, 2026. Updated December 7 at 8:09 AM Central Standard Time.</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#063743"/><stop offset="1" stop-color="#0b5961"/></linearGradient></defs>
 <rect width="1200" height="800" fill="url(#bg)"/>
 <path d="M0 770 C148 731 284 806 441 770 S748 739 919 774 S1115 795 1200 765 V800 H0 Z" fill="#073f49"/>
