@@ -27,7 +27,7 @@
 <circle cx="114" cy="628" r="21" fill="#efb34d"/>
 <text x="114" y="636" fill="#063743" font-size="24" font-weight="700" text-anchor="middle">i</text>
 <text x="153" y="618" fill="#ffffff" font-size="19" font-weight="700">Current temperature reading unavailable</text>
-<text x="153" y="649" fill="#c8e4e5" font-size="17">60&#176;F is the last reported reading, from Dec 8; the water may have changed.</text>
+<text x="153" y="649" fill="#c8e4e5" font-size="17">60&#176;F is the last reported reading, from Dec 8; conditions may have changed.</text>
 <text x="70" y="728" fill="#b9dadc" font-size="16">Sources: Ameren &#183; Village Marina</text>
 <text x="1130" y="728" fill="#ffffff" font-size="16" font-weight="700" text-anchor="end">Updated Dec 10, 2026 &#183; 6:19 PM CST</text>
 <text x="70" y="763" fill="#a4cfd0" font-size="14">Lake level: Bagnell Dam headwater, feet Union Electric datum. Conditions can change.</text>
