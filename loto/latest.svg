@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
 <title id="title">Lake of the Ozarks conditions</title>
-<desc id="desc">Surface water temperature: 55 degrees Fahrenheit, Ameren report posted December 14, 2026 at 7:51 AM Central, via Missouri Network. Lake level: 657.73 feet at Bagnell Dam, observed December 14 at 3 PM Central, US Army Corps of Engineers via Missouri Network; provisional. Updated December 14 at 5:35 PM Central.</desc>
+<desc id="desc">Surface water temperature: 55 degrees Fahrenheit, Ameren report posted December 14, 2026 at 7:51 AM Central, via Missouri Network. Lake level: 657.73 feet at Bagnell Dam, observed December 15 at 5 AM Central, US Army Corps of Engineers via Missouri Network; provisional. Updated December 15 at 8:09 AM Central.</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#063743"/><stop offset="1" stop-color="#0b5961"/></linearGradient></defs>
 <rect width="1200" height="800" fill="url(#bg)"/>
 <path d="M0 770 C148 731 284 806 441 770 S748 739 919 774 S1115 795 1200 765 V800 H0 Z" fill="#073f49"/>
@@ -21,9 +21,9 @@
 <text x="656" y="287" fill="#34535a" font-size="20" font-weight="700">LAKE LEVEL</text>
 <text x="656" y="405" fill="#063743" font-size="80" font-weight="700">657.73<tspan dx="8" font-size="36">ft</tspan></text>
 <line x1="656" y1="437" x2="1094" y2="437" stroke="#dce8e7" stroke-width="2"/>
-<text x="656" y="475" fill="#34535a" font-size="19" font-weight="700">Dec 14 &#183; 3:00 PM CST</text>
+<text x="656" y="475" fill="#34535a" font-size="19" font-weight="700">Dec 15 &#183; 5:00 AM CST</text>
 <text x="656" y="510" fill="#526e74" font-size="18">USACE via Missouri Network</text>
 <text x="70" y="728" fill="#b9dadc" font-size="16">Level provisional &#183; Bagnell Dam</text>
-<text x="1130" y="728" fill="#ffffff" font-size="16" font-weight="700" text-anchor="end">Updated Dec 14, 2026 &#183; 5:35 PM CST</text>
+<text x="1130" y="728" fill="#ffffff" font-size="16" font-weight="700" text-anchor="end">Updated Dec 15, 2026 &#183; 8:09 AM CST</text>
 <text x="70" y="763" fill="#a4cfd0" font-size="14">Temperature report posted 7:51 AM CST &#183; Readings have different times.</text>
 </g></svg>
